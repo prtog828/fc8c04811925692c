@@ -1,0 +1,5 @@
+Video URL:
+https://prtog828.github.io/player/?list=https://raw.githubusercontent.com/prtog828/fc8c04811925692c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://prtog828.github.io/player/?list=https://raw.githubusercontent.com/prtog828/fc8c04811925692c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
